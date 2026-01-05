@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <title>Client Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <section>
+        <div class="styled-header">
+            WELCOME TO C&L PORTAL
+        </div>
+        <div class="box">
+            <div class="form">
+                <img src="../../images/SAYAKOUL .jpg" class="user" alt="User Icon">
+                <h2>Login to your Account</h2>
+                <form id="loginForm">
+                    <div class="inputBx">
+                        <input 
+                            type="text" 
+                            name="username" 
+                            placeholder="Username" 
+                            id="username" 
+                            oninput="validation()" 
+                            required 
+                            autofocus>
+                        <img src="../../images/user.svg" alt="User Icon">
+                    </div>
+                    <div class="inputBx">
+                        <input 
+                            type="password" 
+                            name="password" 
+                            id="password" 
+                            placeholder="Password" 
+                            oninput="validation()" 
+                            required>
+                        <img src="../../images/lock.svg" alt="Lock Icon">
+                    </div>
+                    <label class="remember">
+                        <input type="checkbox"> Remember Me
+                    </label>
+                    <div class="inputBx"> 
+                        <input 
+                            type="submit" 
+                            name="submit" 
+                            value="Login" 
+                            id="submit" 
+                            disabled>
+                    </div>
+                </form>
+                <div id="error-message" class="hidden">Invalid username or password. Please try again.</div>
+                <div>
+                    <span style="float: left;"><a href="#">Forgot Password</a></span>
+                    <span style="float: right;"><a href="#">Sign-up</a></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="error-message" class="hidden">Invalid username or password. Please try again.</div>
+                <div>
+                    <a href="../../Portal/portal.html" class="go-home-btn">Go Home</a>
+
+    </section>
+    <div class="vertical-text">LAWYERS AREA</div>
+    <!-- Go Home Button -->
+
+
+
+
+    <script src="login.js"></script>
+</body>
+</html>

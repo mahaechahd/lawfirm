@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.styled-header {
+    position: fixed; /* Makes it stay at the top of the page */
+    top: 0;
+    left: 0;
+    width: 100%; /* Spans the entire width of the page */
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white background */
+    backdrop-filter: blur(10px); /* Adds the blur effect */
+    color: white; /* Sets text color to white */
+    text-align: center; /* Centers the text */
+    padding: 20px 0; /* Adds vertical spacing */
+    font-size: 24px; /* Adjusts font size */
+    font-weight: bold; /* Makes the text bold */
+    text-transform: uppercase; /* Converts text to uppercase */
+    z-index: 1000; /* Ensures it stays on top of other content */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
+
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../../images/bg1.jpeg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+}
+
+
+
+.box {
+    position: relative;
+    padding: 50px;
+    padding-top: 0px;
+    width: 360px;
+    height: 480px;
+    display: flex;
+    transform: translateY(-800px);
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+    box-shadow: 0 5px 35px rgba(0, 0, 0, 0.4);
+    animation: appare 1.5s linear;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: forwards;
+}
+
+@keyframes appare {
+    0% {
+        transform: translateY(-800px);
+    }
+    40% {
+        transform: translateY(0px);
+    }
+    55% {
+        transform: translateY(-80px);
+    }
+    70% {
+        transform: translateY(0px);
+    }
+    85% {
+        transform: translateY(-40px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+.box::after {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border-radius: 5px;
+    pointer-events: none;
+    background: transparent;
+}
+
+.box .form {
+    position: relative;
+    width: 100%;
+}
+
+.box .form h2 {
+    color: white;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    top: -20px;
+}
+
+.box .form .inputBx {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.box .form .inputBx input {
+    width: 100%;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: transparent;
+    padding: 8px 10px;
+    padding-left: 35px;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    font-weight: 300;
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+.box .form .inputBx input ::placeholder {
+    color: white;
+}
+
+.box .form .inputBx input[type="submit"] {
+    background: white;
+    color: black;
+    max-width: 260px;
+    padding: 8px 24px;
+    box-shadow: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.box .form .inputBx input[type="submit"]:disabled {
+    background: rgb(175, 175, 175);
+    color: rgb(116, 116, 116);
+    font-weight: 300;
+    letter-spacing: 1px;
+    cursor: not-allowed;
+    font-size: 14px;
+}
+
+.box .form .inputBx img {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    transition: scale(0.7);
+    filter: invert(1);
+
+}
+.box .form .inputBx #submit:hover{
+background-color: #c88f4c;
+}
+.remeber {
+    position: relative;
+    display: inline-block;
+    color: white;
+    font-weight: 300;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.box .form p {
+    color: white;
+    font-weight: 300;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.box .form a {
+    color: white;
+}
+
+.box .form a:hover {
+    color: purple;
+}
+
+@media screen and (max-width: 400px) {
+    .box {
+        padding: 20px;
+        width: 310px;
+        height: 420px;
+    }
+}
+
+.user {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: block;
+    position: relative;
+    top: -70px;
+    margin: auto;
+    box-shadow: 0 5px 35px rgba(0, 0, 0, 0.2);
+    border: 5px solid rgba(255, 255, 255, 0.1);
+}
+.hidden {
+    display: none;
+}
+
+#error-message {
+    display: none; 
+    background-color: #f8d7da; 
+    color: #721c24; 
+    border: 1px solid #f5c6cb; 
+    padding: 10px 15px; 
+    margin-top: 15px;  
+    border-radius: 5px; 
+    font-size: 14px; 
+    text-align: center; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    width: 100%; 
+    max-width: 400px;
+    margin: 20px auto; 
+}
+
+
+.vertical-text {
+    position: fixed;
+    top: 50%; 
+    right: 0; 
+    transform: translateY(-50%) rotate(90deg); 
+    transform-origin: center center; 
+    font-size: 46px; 
+    font-weight: bold; 
+    color: white;
+    white-space: nowrap; 
+}
+
+.go-home-btn {
+    position: fixed;
+    bottom: 50px; /* Position the button 20px from the bottom */
+    left: 50px;   /* Position the button 20px from the left */
+    background-color: #c88f4c; /* Blue background */
+    color: white; /* White text color */
+    padding: 10px 20px; /* Padding around the text */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Make the text bold */
+    text-decoration: none; /* Remove the underline from the link */
+    border-radius: 5px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    transition: background-color 0.3s ease; 
+}
+
+.go-home-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}

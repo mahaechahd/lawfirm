@@ -1,0 +1,191 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fefae0;
+    position: relative;
+}
+
+
+
+aside {
+    background-color: #bc6c25;
+    position: fixed;
+    width: 250px;
+    height: 100vh;
+    left: 0;
+    border-right: 1px solid #ddd;
+}
+aside img{
+    width: 110px;
+    height: 110px;
+}
+
+.nav-link {
+    font-size: 1.1em;
+    margin: 10px 0;
+    color: white;
+}
+.nav-link:hover {
+    background-color: #fefae0;
+    color: black;
+    border-radius: 16px;
+    transition: background-color 0.3s;
+
+}
+#logout:hover {
+    background-color: #dc3545;
+    color: white;
+    border-radius: 16px;
+    transition: background-color 0.3s;
+}
+
+/* main */
+.container{
+    justify-content: space-around;
+    position: inherit;
+    gap: 20px;
+}
+.contenu{
+    margin-left: 300px;
+    position: absolute;
+    margin-top: 100px;
+    border-radius: 30px;
+}
+
+.input-group button{
+    background-color: #bc6c25;
+    color: white;
+
+}
+.input-group button:hover{
+    background-color: #fefae0;
+    border-left: 1px solid black;
+}
+
+
+.contenu-2{
+    margin-left: 300px;
+    position: absolute;
+    margin-top: 600px;
+    max-width: 1000px;
+    padding: 20px;
+    height: 1000px;
+
+}
+.contenu2 col{
+    height: 600px;
+}
+#upload{
+    margin-top: 250px;
+    margin-bottom: 70px;
+}
+#book{
+    margin-bottom: 70px;
+}
+#update{
+    margin-bottom: 70px;
+}
+#messages{
+    margin-bottom: 70px;
+}
+.contenu-2 button{
+    background-color: #bc6c25;
+    color: white;
+    border-radius:10px;
+}
+.contenu-2 button:hover{
+    background-color: bisque;
+    border: 1px solid black;
+}
+#contactForm #message{
+    width: 100%;
+}
+
+/* dashboard */
+.dashboard{
+
+    width: 1000px;
+    height: 250px;
+    position: absolute;
+    margin: 550px 0px 0px 280px;
+    border-radius: 15px;
+
+}
+
+.dashboard .custom-card{
+    z-index: 1;
+    margin: 60px;
+    height: 140px;
+    width: 280px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.dashboard .custom-card h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.dashboard .custom-card p {
+    font-size: 1rem;
+    color: #666;
+}
+.dashboard .custom-card:hover {
+    transform: scale(1.05);
+    z-index: 1; /* Ensure it appears above other elements */
+}
+
+#row{
+
+    display: flex;
+    gap: 55px;
+}
+
+@media (max-width: 767px) {
+    .dashboard .custom-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard .custom-card i {
+        font-size: 3rem;
+    }
+
+    .dashboard .custom-card .ms-3 {
+        margin-left: 0;
+    }
+}
+
+/* Message Display Styling */
+#messageDisplay {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+.message-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.message-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.message-item .category {
+    font-weight: bold;
+    color: #bc6c25;
+}
+

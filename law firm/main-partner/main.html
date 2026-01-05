@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Boss Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- end of charts -->
+  <div class="dashboard">
+    <h1>Partners Dashboard</h1>
+    <!-- charts for clients,cases and lawyers-->
+        <div class="container">
+          <div class="chart" id="clientsChart">
+            <h3>Clients</h3>
+            <canvas id="clientsCanvas"></canvas>
+          </div>
+          <div class="chart" id="casesChart">
+            <h3>Cases</h3>
+            <canvas id="casesCanvas"></canvas>
+          </div>
+          <div class="chart" id="lawyersChart">
+            <h3>Lawyers</h3>
+            <canvas id="lawyersCanvas"></canvas>
+          </div>
+
+          
+
+          
+        </div>
+    <div class="tabs">
+      <button onclick="showSection('clients')">Clients</button>
+      <button onclick="showSection('cases')">Cases</button>
+      <button onclick="showSection('lawyers')">Lawyers</button>
+      <a href="../login-partners/login.html"
+       style="position: absolute; top: 10px; right: 10px; padding: 10px 20px; background-color: #ff4500; color: white; border: none; border-radius: 5px; cursor: pointer; text-decoration: none;">
+        Logout
+    </a>
+
+    <!-- Clients Section -->
+    <div id="clients" class="section">
+      <h2>Clients</h2>
+      <button onclick="openClientForm()">Add New Client</button>
+      <table id="clientsTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Cases Section -->
+    <div id="cases" class="section" style="display: none;">
+      <h2>Cases</h2>
+      <button onclick="openCaseForm()">Add New Case</button>
+      <table id="casesTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Case Name</th>
+            <th>Client</th>
+            <th>Lawyer</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Lawyers Section -->
+    <div id="lawyers" class="section" style="display: none;">
+      <h2>Lawyers</h2>
+      <button onclick="openLawyerForm()">Add New Lawyer</button>
+      <table id="lawyersTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Specialization</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Modals -->
+    <div id="clientFormModal" class="modal">
+      <div class="modal-content">
+        <span onclick="closeClientForm()" class="close">&times;</span>
+        <h2>Client</h2>
+        <form id="clientForm">
+          <input type="hidden" id="clientId">
+          <label for="clientName">Name:</label>
+          <input type="text" id="clientName" required>
+          <label for="clientEmail">Email:</label>
+          <input type="email" id="clientEmail" required>
+          <label for="clientPhone">Phone:</label>
+          <input type="text" id="clientPhone" required>
+          <button type="submit">Save</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="caseFormModal" class="modal">
+      <div class="modal-content">
+        <span onclick="closeCaseForm()" class="close">&times;</span>
+        <h2>Case</h2>
+        <form id="caseForm">
+          <input type="hidden" id="caseId">
+          <label for="caseName">Case Name:</label>
+          <input type="text" id="caseName" required>
+          <label for="caseClient">Client:</label>
+          <select id="caseClient" required></select>
+          <label for="caseLawyer">Lawyer:</label>
+          <select id="caseLawyer" required></select>
+          <button type="submit">Save</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="lawyerFormModal" class="modal">
+      <div class="modal-content">
+        <span onclick="closeLawyerForm()" class="close">&times;</span>
+        <h2>Lawyer</h2>
+        <form id="lawyerForm">
+          <input type="hidden" id="lawyerId">
+          <label for="lawyerName">Name:</label>
+          <input type="text" id="lawyerName" required>
+          <label for="lawyerEmail">Email:</label>
+          <input type="email" id="lawyerEmail" required>
+          <label for="lawyerSpecialization">Specialization:</label>
+          <input type="text" id="lawyerSpecialization" required>
+          <button type="submit">Save</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

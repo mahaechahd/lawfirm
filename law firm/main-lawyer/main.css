@@ -1,0 +1,146 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fefae0;
+    position: relative;
+}
+
+
+.contenu{
+    margin-bottom: 100px;
+}
+
+.contenu i {
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/image3.jpeg);
+    background-position: center;
+    background-attachment: fixed; 
+    display: flex;
+    background-size: cover;
+    background-size: cover;
+    
+}
+.custom-card {
+    display: flex;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+
+}
+
+.custom-card:hover {
+    transform: scale(1.05);
+}
+
+.custom-card i {
+    font-size: 2rem;
+    color: #007bff;
+    margin-right: 20px;
+}
+
+.custom-card .ms-3 {
+    margin-left: 10px;
+}
+
+.custom-card h1 {
+    font-size: 2rem;
+    margin-bottom: 0px;
+    color: #333;
+}
+
+.custom-card p {
+    font-size: 1rem;
+    color: #666;
+}
+
+.row {
+    margin-top: 40px;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 767px) {
+    .custom-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .custom-card i {
+        font-size: 3rem;
+    }
+
+    .custom-card .ms-3 {
+        margin-left: 0;
+    }
+}
+.addition {
+    font-family: 'Times New Roman', Times, serif;
+    height: 400px; /* Height of the element */
+    margin-top: 150px;
+    /* background-color: rgba(255, 166, 1, 0.308);  */
+    background-image: url(../images/bg2.jpeg); 
+    background-repeat: no-repeat; 
+    left: 0; 
+}
+.addition .txt{
+    margin-left: 700px;
+    align-items: center;
+    justify-items: center;
+    padding: 100px;
+}
+
+.addition1 {
+    font-family: 'Times New Roman', Times, serif; /* Font family */
+    height: 400px; /* Height of the element */
+    margin-top: 150px; /* Space above the element */
+    /* background-color: rgba(255, 166, 1, 0.308);  */
+    background-image: url(../images/bg1.jpeg); /* Background image */
+    background-repeat: no-repeat; /* Prevent background image from repeating */
+    background-position: right; /* Position the background image to the right */
+    position: absolute; /* Positioning the element */
+    right: 0; /* Stick to the right side */
+}
+
+.addition1 .txt {
+    margin-right: 700px; /* Align text to the right */
+    align-items: center; /* Center align items vertically */
+    justify-items: center; /* Center align items horizontally */
+    padding: 100px; /* Padding for text */
+}
+
+
+
+
+.footer {
+    background-color: rgb(70, 70, 70); /* Black background */
+    color: white; 
+    text-align: center; 
+    padding: 10px 0;
+    bottom: 0; 
+    width: 100%; 
+    margin-top: 700px;
+    margin-bottom: 0%;
+}
+
+.footer a {
+    color: white; /* White link color */
+    text-decoration: none; /* Remove underline from links */
+}
+
+.footer a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+
+
+
+
+
+
+

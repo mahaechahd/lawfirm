@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="../images/C&l logo.png" type="image/x-icon">
+
+    
+    <title>Home |C&l </title>
+</head>
+<body>
+    <header class="py-2" style="background-color: white;">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <span class="text-dark fw-bold">Cabinet de consultation juridique</span>
+            <!-- LinkedIn Icon -->
+            <a class="linkedin" href="https://www.linkedin.com/in/chahdleila 12a708240/" target="_blank">
+                <img src="../images/linkedin.svg" width="25" height="25">
+            </a>
+        </div>
+    </header>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg" style="background-color: #dda15e;">
+        <div class="container-fluid">
+            <!-- Logo -->
+            <a class="navbar-brand" href="../home/inedx.html">
+                <img src="../images/ C&l logo.png" width="60" height="60">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Centered nav items -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../home/inedx.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../about/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../Portal/portal.html">Portal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../contact/contact.html">Contact</a>
+                    </li>
+                </ul>
+                <!-- Language selector -->
+                <div class="d-flex align-items-center position-relative">
+                    <!-- Language icon on the right -->
+                    <img src="../images/translate.svg" width="20" height="20">
+                    <!-- Dropdown for language selector -->
+                    <select id="language-selector" class="form-select form-select-sm pe-5" style="width: auto;" onchange="updateLanguageLabel()">
+                        <option value="en" selected>EN</option>
+                        <option value="es">ES</option>
+                        <option value="fr">FR</option>
+                        <option value="ar">AR</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <br><br><br>
+
+    <div id="fullWidthCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#fullWidthCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#fullWidthCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+    
+        <!-- Carousel Items -->
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- First Slide -->
+                <div class="carousel-item active">
+                    <img src="../images/image1.jpeg" class="d-block w-100" alt="First Slide">
+                </div>
+                <!-- Second Slide -->
+                <div class="carousel-item">
+                    <img src="../images/image2.jpeg" class="d-block w-100" alt="Second Slide">
+                </div>
+                <!-- Third Slide -->
+                <div class="carousel-item">
+                    <img src="../images/image3.jpeg" class="d-block w-100" alt="Third Slide">
+                </div>
+            </div>
+            <!-- Navigation buttons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        
+
+<br><br><br><br>
+    
+<div class="content-1 d-flex align-items-center">
+    <div class="text-content">
+        <p class="headline">Don't Feel<br />Helpless We<br />Fight for Justice</p>
+        <p class="desc">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. <br />Lorem Ipsum has been the industry's standard dummy text
+            ever since the 1500s,
+        </p>
+        <a href="../about/about.html">
+            <button class="button-1">Learn About Us</button>
+        </a>
+    </div>
+    <i class="law-icon-circle">
+        <img src="../images/C&l logo.png" alt="Law Icon">
+    </i>
+</div>
+<hr>
+<h3 class="title"> C&l LAW FIRM</h3>
+<br><br><br>
+
+<div class="centered-text" id="text">
+    C&l Law Firm est un Cabinet de conseil juridique pluridisciplinaire qui accompagne ses clients depuis plus de 20 ans,
+    au Maroc et à l'international. <br>
+    C&l Law Firm vous propose un service complet de conseil, d'assistance et d'orientation en droit des affaires,
+    assurant ainsi une assistance globale répondant à l'ensemble des besoins de ses clients, 
+    une cohérence des solutions proposées, ainsi qu'une gestion efficace des coûts.
+</div>
+<hr>
+<h3 class="title">Fields of Expertise</h3>
+
+<div class="container mt-5">
+    <div class="row">
+        <!-- Card 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i > <img src="../images/business icone.png" width="80px" height="80px" alt="business"></i> <!-- Icon -->
+                    <h5 class="card-title">Business Law</h5>
+                    <p class="card-text">
+                        Providing expert legal advice on business matters.
+                    Lorem ipsum, dolor sit amet consectetur adipisicing 
+                    elit. Adipisci, illum.
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i> <img src="../images/property.png" width="80px" height="80px" alt="property"></i> <!-- Icon -->
+                    <h5 class="card-title">Intellectual Property</h5>
+                    <p class="card-text">
+                        Protecting your intellectual assets effectively.
+                    Lorem ipsum, dolor sit amet consectetur 
+                    adipisicing elit. Adipisci, illum.
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i><img src="../images//employment.png" width="80px" height="80px" alt="property"></i> <!-- Icon -->
+                    <h5 class="card-title">Employment Law</h5>
+                    <p class="card-text">
+                        Navigating employer-employee relationships.
+                    Lorem ipsum, dolor sit amet consectetur adipisicing
+                     elit. Adipisci, illum.
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+
+        <!-- Card 4 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i> <img src="../images/insurance.png" width="80px" height="80px" alt="insurrance"></i> <!-- Icon -->
+                    <h5 class="card-title">Insurance Law</h5>
+                    <p class="card-text">
+                        Comprehensive corporate legal services.
+                        Lorem ipsum, dolor sit amet consectetur adipisicing 
+                        elit. Ipsum, eligendi.
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i> <img src="../images/litigation.png" width="80px" height="80px" alt="Litigation"></i> <!-- Icon -->
+                    <h5 class="card-title">Litigation</h5>
+                    <p class="card-text">
+                        Strategic representation in disputes and trials.
+                        Lorem ipsum, dolor sit amet consectetur
+                         adipisicing elit. Quam, harum.
+
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-md-4 mb-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <i> <img src="../images/international.png" width="80px" height="80px" alt="international"></i> <!-- Icon -->
+                    <h5 class="card-title">International Law</h5>
+                    <p class="card-text">
+                        Advising on cross-border legal matters.
+                        Lorem ipsum dolor sit amet, consectetur adipisicing 
+                        elit. Doloremque, quibusdam?
+                    </p>
+                    <a href="#" class="card-link">Read more></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<br><br><br><br><br><br>
+<hr>
+<div class="quote-section">
+    <div class="quote-sign">“</div> <!-- Quote Icon -->
+    <br>
+    <p class="quote-text">"Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    <br> Lorem ipsum dolor sit amet consectetur adipisicing.
+
+    </p> <!-- Quote Text -->
+    <div class="quoter-profile">
+        <img src="../images/content-content.webp" alt="Quoter Image" class="quoter-image">
+        <p class="quoter-name"> chahd leila </p>
+    </div>
+</div>
+
+<hr>
+<br>
+<div class="container mt-3">
+    <div class="row">
+        <!-- Card 1 -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="../images/im1.png" class="card-img-top" alt="E-Police Portal">
+                <div class="card-body">
+                    <h5 class="card-title">Morocco's DGSN Launches E-Police Digital Portal</h5>
+                    <p class="card-text">The General Directorate of National Security (DGSN) has introduced a new digital platform to streamline public services.</p>
+                    <a href="https://www.moroccoworldnews.com/2024/12/35789/moroccos-dgsn-launches-e-police-digital-portal" class="btn btn-primary">Read more</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="../images/im4.png" class="card-img-top" alt="UN Death Penalty Vote">
+                <div class="card-body">
+                    <h5 class="card-title">CNDH President Hails UN Death Penalty Vote</h5>
+                    <p class="card-text">The President of the National Human Rights Council (CNDH) describes Morocco's UN vote on the death penalty as a milestone for justice.</p>
+                    <a href="https://www.moroccoworldnews.com/2024/12/35790/cndh-president-calls-moroccos-un-death-penalty-vote-a-milestone-for-justice" class="btn btn-primary">Read more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <!-- Card 3 -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="../images/im5.png" class="card-img-top" alt="Bird Flu Case">
+                <div class="card-body">
+                    <h5 class="card-title">US Reports First Severe Case of Bird Flu in Human</h5>
+                    <p class="card-text">The United States has reported its first severe human case of bird flu, according to a recent statement.</p>
+                    <a href="https://en.hespress.com/35791/us-reports-first-severe-case-of-bird-flu-in-human-statement.html" class="btn btn-primary">Read more</a>
+                </div>
+            </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100">
+                <img src="../images/im6.png" class="card-img-top" alt="Pepper Production">
+                <div class="card-body">
+                    <h5 class="card-title">Morocco's Pepper Production Drops Amid Cold Weather</h5>
+                    <p class="card-text">Pepper production in Morocco has declined due to cold weather and viral outbreaks, impacting local markets.</p>
+                    <a href="https://en.hespress.com/35792/moroccos-pepper-production-drops-amid-cold-weather-viral-outbreaks.html" class="btn btn-primary">Read more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<hr>
+<div id="tenth">
+    <div id="tenth-background">
+  <div id="logo">
+    <img src="../images/C&l logo.png" width="40px" height="40px">
+    <p>Receive updates and latest news<br>direct from Simply enter.</p>
+    <ul  >
+      <li id="white">+212 </li>
+      <li id="blue">7885 3222</li>
+    </ul >
+    <p><bouayad.chahd>@gmail.com</p>
+  </div>
+  <div id="our-support">
+    <h4>OUR SUPPORT</h4>
+    <ul >
+        <li><a href="#">Advanced</a></li>
+        <li><a href="#"> Management</a></li>
+        <li><a href="#"> Corporate</a></li>
+        <li><a href="#"> Customer</a></li>
+        <li><a href="#"> Information</a></li>
+    </ul>
+  </div>
+  <div id="quick-link">
+    <h4>QUICK LINK</h4>
+    <ul style="list-style-type: none">
+        <li><a href="#">New Law </a></li>
+        <li><a href="#">About </a></li>
+        <li><a href="#">Privacy Policy </a></li>
+        <li><a href="#">Licenses </a></li>
+    </ul>
+  </div>
+  <div id="newsletter">
+    <h4>NEWSLETTER</h4>
+    <P>Subscribe now to get daily updates</P>
+    <div id="email-address">
+      <p>Email Address</p>
+      <button>Send</button>
+    </div>
+  </div>
+  
+  </div>
+  <div id="copyrights">
+    <div id="text">
+  <span>Copyrights 2021 All rights reserved | C&l LAW FIRM </span>
+    </div>
+  <div id="social">
+  <img src="../images/facebook.svg" >
+  <img src="../images/instagram.svg"/>
+  <img src="../images/globe.svg"/>
+
+  </div>
+  </div>
+</div>
+
+
+<script src="../home/index.js"></script>
+<!-- bootsrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
